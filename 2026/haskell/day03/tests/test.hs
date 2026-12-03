@@ -58,7 +58,7 @@ unitTests =
     ]
 
 assert_Part1Example1 :: Assertion
-assert_Part1Example1 = part1 example1 @?= 0
+assert_Part1Example1 = part1 example1 @?= 5
 
 assert_Part2Example1 :: Assertion
 assert_Part2Example1 = part2 example1 @?= 0
@@ -68,4 +68,4 @@ assert_Part2Example1 = part2 example1 @?= 0
 ----------------------------------------------------------------------------------------------------------------------}
 
 example1 :: String
-example1 = ""
+example1 = "#.#.#\n.....\n#.#.#\n.....\n#.#.#"
